@@ -2,9 +2,12 @@
 
 Define, draw and compare probability distributions in the browser: 38
 parametric families in several parameterisations each, empirical distributions
-from data, truncation, summary statistics, fits by maximum likelihood and the
-method of moments ranked by AIC, BIC and goodness-of-fit tests, and
-calculations from probabilities to Monte Carlo sums.
+from data, mixtures, truncation, summary statistics, fits by maximum likelihood
+and the method of moments ranked by AIC, BIC and goodness-of-fit tests, with a
+parametric bootstrap for how sure a fit is, fits to percentiles, and
+calculations from probabilities to Monte Carlo sums, whose draws can have rank
+correlations. A set of distributions can be saved as a file, sent as a link and
+written as a Python script.
 
 **On the web:** <https://kvotab.se/distributions.html>
 
