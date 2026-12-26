@@ -6,8 +6,10 @@ from data, mixtures, truncation, summary statistics, fits by maximum likelihood
 and the method of moments ranked by AIC, BIC and goodness-of-fit tests, with a
 parametric bootstrap for how sure a fit is, fits to percentiles, and
 calculations from probabilities to Monte Carlo sums, whose draws can have rank
-correlations. A set of distributions can be saved as a file, sent as a link and
-written as a Python script.
+correlations. Data come from CSV files, Excel workbooks or the clipboard, and
+values known only as limits ("<0.5") count as what they are. A set of
+distributions has a title and notes; it can be saved as a file, sent as a link,
+printed or saved as a report, taken to Excel and written as a Python script.
 
 **On the web:** <https://kvotab.se/distributions.html>
 
